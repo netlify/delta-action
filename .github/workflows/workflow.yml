@@ -35,7 +35,7 @@ jobs:
           os=${{ matrix.os }}
           echo "::set-output name=os::${os/-latest/}"
         shell: bash
-      - uses: codecov/codecov-action@v3
+      - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7
         with:
           file: coverage/coverage-final.json
           flags: ${{ steps.test-coverage-flags.outputs.os }}
